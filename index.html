@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switches in html</title>
+</head>
+<body>
+<h2 style="border: 5px solid maroon;background-color: lightyellow;font-size: 40px;font-weight: bolder;font-style: italic;text-align: center;text-decoration: underline;color: darkviolet;">Do you know what is today's date?</h2>   
+<p id="demo" style="font-size: 30px; font-weight: bold; text-align: center;color: deeppink;text-decoration: underline"></p> 
+<script>
+    var d = new Date();
+    var n = d.getDay();
+    switch (n) {
+        case 0:
+            document.getElementById("demo").innerHTML = "Today is Sunday";
+            break;
+        case 1:
+            document.getElementById("demo").innerHTML = "Today is Monday";
+            break;
+        case 2:
+            document.getElementById("demo").innerHTML = "Today is Tuesday";
+            break;
+        case 3:
+            document.getElementById("demo").innerHTML = "Today is Wednesday";
+            break;
+        case 4:
+            document.getElementById("demo").innerHTML = "Today is Thursday";
+            break;
+        case 5:
+            document.getElementById("demo").innerHTML = "Today is Friday";
+            break;
+        case 6:
+            document.getElementById("demo").innerHTML = "Today is Saturday";
+            break;
+    }
+</script>
+</body>
+</html>
